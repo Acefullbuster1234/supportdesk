@@ -1,5 +1,6 @@
 const ticketList = document.querySelector('#ticket-list');
 const ticketMessage = document.querySelector('#ticket-message');
+const assignmentErrorBanner = document.querySelector('#assignment-error-banner');
 
 function getSupporter() {
     try {
@@ -72,6 +73,7 @@ function createTicketItem(ticket, supporter) {
 }
 
 async function assignTicket(ticketId, supporter, button) {
+    assignmentErrorBanner.hidden = true;
     button.disabled = true;
     button.textContent = 'Assigning...';
 
@@ -83,13 +85,16 @@ async function assignTicket(ticketId, supporter, button) {
         });
         const result = await response.json();
         if (!response.ok) {
+            if (response.status === 409) {
+                throw new Error('This ticket is already assigned, please refresh page.');
+            }
             throw new Error(result.error || 'Unable to assign this ticket.');
         }
 
         await loadTickets();
     } catch (error) {
-        ticketMessage.textContent = error.message || 'Unable to assign this ticket. Please try again.';
-        ticketMessage.hidden = false;
+        assignmentErrorBanner.textContent = error.message || 'Unable to assign this ticket. Please try again.';
+        assignmentErrorBanner.hidden = false;
         button.disabled = false;
         button.textContent = 'Assigned to me';
     }
