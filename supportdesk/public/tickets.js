@@ -48,9 +48,16 @@ function createTicketItem(ticket, supporter) {
     if (ownerId) {
         const ownerMessage = document.createElement('p');
         ownerMessage.className = 'ticket-owner';
-        ownerMessage.textContent = String(ownerId) === supporter.id
-            ? 'Assigned to me'
-            : 'Already assigned';
+        if (String(ownerId) === supporter.id) {
+            ownerMessage.textContent = 'Assigned to me';
+        } else {
+            const ownerName = ticket.owner && typeof ticket.owner === 'object'
+                ? ticket.owner.name
+                : null;
+            ownerMessage.textContent = ownerName
+                ? `Already assigned to ${ownerName}`
+                : 'Already assigned';
+        }
         item.append(ownerMessage);
         return item;
     }
