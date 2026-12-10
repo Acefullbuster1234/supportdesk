@@ -4,12 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c79cba3c-219c-4e4c-90b0-7146e2c44ac2" name="Changes" comment="amend status">
-      <change afterPath="$PROJECT_DIR$/test/ProductOwner.test.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/Ticket.test.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-    </list>
+    <list default="true" id="c79cba3c-219c-4e4c-90b0-7146e2c44ac2" name="Changes" comment="amend test" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -49,61 +44,61 @@
 }]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000289029" />
-      <entry key="MS500" value="1.008115448157398" />
-      <entry key="S2" value="1.4302911522062025" />
-      <entry key="S5" value="2.0623631294945985" />
-      <entry key="S10" value="2.4942115199847814" />
-      <entry key="S30" value="4.34758939918712" />
-      <entry key="S60" value="8.50818114926328" />
-      <entry key="M2" value="15.389157701897286" />
-      <entry key="M5" value="33.8966986148548" />
-      <entry key="M10" value="60.81191955536603" />
-      <entry key="M15" value="88.6029214384965" />
-      <entry key="M30" value="206.8603056104427" />
-      <entry key="H1" value="482.4330831264965" />
-      <entry key="H2" value="848.9168811171646" />
-      <entry key="H4" value="1165.558409781413" />
-      <entry key="D1" value="1543.116789868807" />
-      <entry key="W1" value="1621.4906736921325" />
+      <entry key="MS100" value="1.3943207724886688" />
+      <entry key="MS500" value="3.57206285242237" />
+      <entry key="S2" value="11.752860040441416" />
+      <entry key="S5" value="24.48289212611903" />
+      <entry key="S10" value="43.85959276286168" />
+      <entry key="S30" value="99.78238141317213" />
+      <entry key="S60" value="136.4514219708239" />
+      <entry key="M2" value="163.24582509309937" />
+      <entry key="M5" value="188.07877679966" />
+      <entry key="M10" value="213.6034082948801" />
+      <entry key="M15" value="239.39560226614404" />
+      <entry key="M30" value="344.5862505142121" />
+      <entry key="H1" value="605.739494645675" />
+      <entry key="H2" value="979.2917670215331" />
+      <entry key="H4" value="1317.1950507312454" />
+      <entry key="D1" value="1733.0520579044273" />
+      <entry key="W1" value="1820.8251367181078" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.5904774896447736E-211" />
-      <entry key="S2" value="3.2243104405319896E-53" />
-      <entry key="S5" value="1.4986480618754534E-21" />
-      <entry key="S10" value="5.4567528766324004E-11" />
-      <entry key="S30" value="6.016514259544287E-4" />
-      <entry key="S60" value="0.03469597208539934" />
-      <entry key="M2" value="0.2679633228854028" />
-      <entry key="M5" value="1.0647538469583064" />
-      <entry key="M10" value="1.9267302604121994" />
-      <entry key="M15" value="2.4268466335686165" />
-      <entry key="M30" value="3.4825698134823426" />
-      <entry key="H1" value="5.995221068086802" />
-      <entry key="H2" value="10.026296695955356" />
-      <entry key="H4" value="13.883499058157344" />
-      <entry key="D1" value="18.773299957120305" />
-      <entry key="W1" value="19.818854474055634" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.0984955005413884E-187" />
+      <entry key="S5" value="3.170210744136662E-75" />
+      <entry key="S10" value="7.936490936581748E-38" />
+      <entry key="S30" value="6.816734247134993E-13" />
+      <entry key="S60" value="1.1678707089639494E-6" />
+      <entry key="M2" value="0.0015546520642581749" />
+      <entry key="M5" value="0.1357289092901652" />
+      <entry key="M10" value="0.687911372009098" />
+      <entry key="M15" value="1.2213778660272752" />
+      <entry key="M30" value="2.470607117130273" />
+      <entry key="H1" value="5.049601780976099" />
+      <entry key="H2" value="9.201667079342648" />
+      <entry key="H4" value="13.300314708812554" />
+      <entry key="D1" value="18.639508211372178" />
+      <entry key="W1" value="19.7986149862029" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9659363289525711" />
-      <entry key="MS500" value="1.001142017975049" />
-      <entry key="S2" value="1.4278041119492302" />
-      <entry key="S5" value="2.060888867863654" />
-      <entry key="S10" value="2.4901728148692017" />
-      <entry key="S30" value="4.327460180488325" />
-      <entry key="S60" value="8.519914217341837" />
-      <entry key="M2" value="15.633952213185848" />
-      <entry key="M5" value="34.92205613866151" />
-      <entry key="M10" value="62.696227123342965" />
-      <entry key="M15" value="90.9922783710977" />
-      <entry key="M30" value="210.316511769013" />
-      <entry key="H1" value="488.4096300368635" />
-      <entry key="H2" value="858.9300275668097" />
-      <entry key="H4" value="1179.4335530614676" />
-      <entry key="D1" value="1561.8883220166347" />
-      <entry key="W1" value="1641.3092641491285" />
+      <entry key="MS100" value="1.3620952289556232" />
+      <entry key="MS500" value="3.5526911754928285" />
+      <entry key="S2" value="11.735831758861334" />
+      <entry key="S5" value="24.468034527557442" />
+      <entry key="S10" value="43.845972070380114" />
+      <entry key="S30" value="99.77155837487034" />
+      <entry key="S60" value="136.44348401223368" />
+      <entry key="M2" value="163.240282321377" />
+      <entry key="M5" value="188.20303534581836" />
+      <entry key="M10" value="214.27145620268857" />
+      <entry key="M15" value="240.59451020271763" />
+      <entry key="M30" value="347.0360835281393" />
+      <entry key="H1" value="610.7722556989049" />
+      <entry key="H2" value="988.4807890705526" />
+      <entry key="H4" value="1330.487067231806" />
+      <entry key="D1" value="1751.6897612593425" />
+      <entry key="W1" value="1840.6234808462386" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -143,7 +138,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "Vitest.Ticket.test.js.executor": "Run",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "issue-17",
+    "git-widget-placeholder": "issue-19",
     "javascript.nodejs.core.library.configured.version": "26.13.1",
     "javascript.nodejs.core.library.typings.version": "26.6.11",
     "javascript.preferred.runtime.type.id": "node",
@@ -177,7 +172,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796890579099</updated>
-      <workItem from="1796890580129" duration="12202000" />
+      <workItem from="1796890580129" duration="12716000" />
     </task>
     <task id="LOCAL-00001" summary="done">
       <option name="closed" value="true" />
@@ -259,7 +254,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796900789492</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="amend status">
+      <option name="closed" value="true" />
+      <created>1796903270292</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1796903270292</updated>
+    </task>
+    <task id="LOCAL-00012" summary="amend test">
+      <option name="closed" value="true" />
+      <created>1796903384985</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796903384985</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -273,6 +284,8 @@
     <MESSAGE value="assgined ticket i html" />
     <MESSAGE value="amend name of the assigned" />
     <MESSAGE value="amend status" />
-    <option name="LAST_COMMIT_MESSAGE" value="amend status" />
+    <MESSAGE value="product owner test" />
+    <MESSAGE value="amend test" />
+    <option name="LAST_COMMIT_MESSAGE" value="amend test" />
   </component>
 </project>
