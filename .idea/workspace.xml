@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c79cba3c-219c-4e4c-90b0-7146e2c44ac2" name="Changes" comment="amend name of the assigned">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/supportdesk/public/tickets.js" beforeDir="false" afterPath="$PROJECT_DIR$/supportdesk/public/tickets.js" afterDir="false" />
-    </list>
+    <list default="true" id="c79cba3c-219c-4e4c-90b0-7146e2c44ac2" name="Changes" comment="amend name of the assigned" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,7 +25,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="issue-11" />
+        <entry key="$PROJECT_DIR$" value="master" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -47,61 +44,61 @@
 }]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000076377" />
-      <entry key="MS500" value="1.0059785033018347" />
-      <entry key="S2" value="1.2952879879251977" />
-      <entry key="S5" value="2.2307068310001057" />
-      <entry key="S10" value="3.8755129794479775" />
-      <entry key="S30" value="6.604796938179671" />
-      <entry key="S60" value="7.699864188948549" />
-      <entry key="M2" value="8.82367605609134" />
-      <entry key="M5" value="17.47483729437231" />
-      <entry key="M10" value="53.159062387934696" />
-      <entry key="M15" value="106.49287444213145" />
-      <entry key="M30" value="299.1640097506577" />
-      <entry key="H1" value="608.147456927104" />
-      <entry key="H2" value="921.830246027653" />
-      <entry key="H4" value="1153.9314016758995" />
-      <entry key="D1" value="1403.5437258763618" />
-      <entry key="W1" value="1452.6217392398123" />
+      <entry key="MS100" value="1.0000000770302313" />
+      <entry key="MS500" value="1.0377861377145472" />
+      <entry key="S2" value="1.4911443760557483" />
+      <entry key="S5" value="2.6882908120252207" />
+      <entry key="S10" value="4.449698854540821" />
+      <entry key="S30" value="6.9784719008175475" />
+      <entry key="S60" value="7.965878188471735" />
+      <entry key="M2" value="10.14601861288062" />
+      <entry key="M5" value="23.687917727561267" />
+      <entry key="M10" value="54.277676815403204" />
+      <entry key="M15" value="97.45399309970834" />
+      <entry key="M30" value="268.96906033429025" />
+      <entry key="H1" value="575.4583642301616" />
+      <entry key="H2" value="909.0442385703404" />
+      <entry key="H4" value="1165.693097043615" />
+      <entry key="D1" value="1448.8977193103867" />
+      <entry key="W1" value="1505.3411647742685" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="2.589677284329018E-180" />
-      <entry key="S30" value="3.384253771524912E-60" />
-      <entry key="S60" value="4.3795172349937824E-30" />
-      <entry key="M2" value="5.8855218575283015E-15" />
-      <entry key="M5" value="8.118191628409493E-6" />
-      <entry key="M10" value="0.00966459334029437" />
-      <entry key="M15" value="0.10642269283064418" />
-      <entry key="M30" value="1.238438676284982" />
-      <entry key="H1" value="4.376687321678853" />
-      <entry key="H2" value="8.328602685401329" />
-      <entry key="H4" value="11.529320502102356" />
-      <entry key="D1" value="15.14687520022428" />
-      <entry key="W1" value="15.875173949705474" />
+      <entry key="S10" value="6.153121619434277E-203" />
+      <entry key="S30" value="9.729253938979723E-68" />
+      <entry key="S60" value="7.425651249263255E-34" />
+      <entry key="M2" value="7.663711215053685E-17" />
+      <entry key="M5" value="1.4299503562390867E-6" />
+      <entry key="M10" value="0.004056153814984984" />
+      <entry key="M15" value="0.05965609170067296" />
+      <entry key="M30" value="0.9272242545213244" />
+      <entry key="H1" value="3.787046689265829" />
+      <entry key="H2" value="7.747288232124171" />
+      <entry key="H4" value="11.1196853124368" />
+      <entry key="D1" value="15.055823374674295" />
+      <entry key="W1" value="15.861505865414243" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9592641193325909" />
-      <entry key="MS500" value="0.9976457124880993" />
-      <entry key="S2" value="1.2926052095802658" />
-      <entry key="S5" value="2.2289659232321384" />
-      <entry key="S10" value="3.8740898068983722" />
-      <entry key="S30" value="6.60402074228159" />
-      <entry key="S60" value="7.699377590382121" />
-      <entry key="M2" value="8.822902142062668" />
-      <entry key="M5" value="17.473050467331305" />
-      <entry key="M10" value="53.166685838573684" />
-      <entry key="M15" value="106.59693159423536" />
-      <entry key="M30" value="300.3975501028501" />
-      <entry key="H1" value="612.5165207099038" />
-      <entry key="H2" value="930.1516452273854" />
-      <entry key="H4" value="1165.455710957113" />
-      <entry key="D1" value="1418.6894956757842" />
-      <entry key="W1" value="1468.4967474322343" />
+      <entry key="MS100" value="0.9659364033311444" />
+      <entry key="MS500" value="1.0306176252583044" />
+      <entry key="S2" value="1.4885736866701273" />
+      <entry key="S5" value="2.6865080376223167" />
+      <entry key="S10" value="4.448262204581111" />
+      <entry key="S30" value="6.977732669133984" />
+      <entry key="S60" value="7.96545745594424" />
+      <entry key="M2" value="10.145741156567992" />
+      <entry key="M5" value="23.687376874071933" />
+      <entry key="M10" value="54.28069917121743" />
+      <entry key="M15" value="97.51218327897453" />
+      <entry key="M30" value="269.8925336531127" />
+      <entry key="H1" value="579.2387686701536" />
+      <entry key="H2" value="916.7848021245782" />
+      <entry key="H4" value="1176.8079369113789" />
+      <entry key="D1" value="1463.9524418434225" />
+      <entry key="W1" value="1521.2025047261543" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -139,7 +136,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "issue-13",
+    "git-widget-placeholder": "issue-15",
     "javascript.nodejs.core.library.configured.version": "26.13.1",
     "javascript.nodejs.core.library.typings.version": "26.6.11",
     "javascript.preferred.runtime.type.id": "node",
@@ -173,7 +170,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796890579099</updated>
-      <workItem from="1796890580129" duration="8995000" />
+      <workItem from="1796890580129" duration="9679000" />
     </task>
     <task id="LOCAL-00001" summary="done">
       <option name="closed" value="true" />
@@ -239,7 +236,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796899345977</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="amend name of the assigned">
+      <option name="closed" value="true" />
+      <created>1796900199776</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796900199776</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

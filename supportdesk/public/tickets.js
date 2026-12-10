@@ -1,6 +1,7 @@
 const ticketList = document.querySelector('#ticket-list');
 const ticketMessage = document.querySelector('#ticket-message');
-const assignmentErrorBanner = document.querySelector('#assignment-error-banner');
+const ticketErrorBanner = document.querySelector('#ticket-error-banner');
+const ticketStatuses = ['Open', 'In Progress', 'Closed'];
 
 function getSupporter() {
     try {
@@ -30,26 +31,43 @@ function createTicketItem(ticket, supporter) {
     status.className = 'ticket-status';
 
     const statusLabel = document.createElement('span');
-    statusLabel.className = `status-dot ${{
-        Open: 'status-open',
-        'In Progress': 'status-in-progress',
-        Closed: 'status-closed',
-    }[ticket.status] || 'status-unknown'}`;
+    setStatusDot(statusLabel, ticket.status);
     statusLabel.setAttribute('aria-hidden', 'true');
-
-    const statusText = document.createElement('span');
-    statusText.textContent = ticket.status;
-    status.append(statusLabel, statusText);
-
-    item.append(heading, description, status);
 
     const ownerId = ticket.owner && typeof ticket.owner === 'object'
         ? ticket.owner._id
         : ticket.owner;
+    const isOwner = String(ownerId) === supporter.id;
+
+    status.append(statusLabel);
+    if (isOwner) {
+        const statusSelect = document.createElement('select');
+        statusSelect.className = 'ticket-status-select';
+        statusSelect.setAttribute('aria-label', `Status for ${ticket.title}`);
+        for (const ticketStatus of ticketStatuses) {
+            const option = document.createElement('option');
+            option.value = ticketStatus;
+            option.textContent = ticketStatus;
+            statusSelect.append(option);
+        }
+        statusSelect.value = ticket.status;
+        statusSelect.dataset.previousStatus = ticket.status;
+        statusSelect.addEventListener('change', () => {
+            updateTicketStatus(ticket._id, supporter, statusSelect, statusLabel);
+        });
+        status.append(statusSelect);
+    } else {
+        const statusText = document.createElement('span');
+        statusText.textContent = ticket.status;
+        status.append(statusText);
+    }
+
+    item.append(heading, description, status);
+
     if (ownerId) {
         const ownerMessage = document.createElement('p');
         ownerMessage.className = 'ticket-owner';
-        if (String(ownerId) === supporter.id) {
+        if (isOwner) {
             ownerMessage.textContent = 'Assigned to me';
         } else {
             const ownerName = ticket.owner && typeof ticket.owner === 'object'
@@ -72,8 +90,22 @@ function createTicketItem(ticket, supporter) {
     return item;
 }
 
+function setStatusDot(dot, status) {
+    const statusClass = {
+        Open: 'status-open',
+        'In Progress': 'status-in-progress',
+        Closed: 'status-closed',
+    }[status] || 'status-unknown';
+    dot.className = `status-dot ${statusClass}`;
+}
+
+function showTicketError(message) {
+    ticketErrorBanner.textContent = message;
+    ticketErrorBanner.hidden = false;
+}
+
 async function assignTicket(ticketId, supporter, button) {
-    assignmentErrorBanner.hidden = true;
+    ticketErrorBanner.hidden = true;
     button.disabled = true;
     button.textContent = 'Assigning...';
 
@@ -93,10 +125,37 @@ async function assignTicket(ticketId, supporter, button) {
 
         await loadTickets();
     } catch (error) {
-        assignmentErrorBanner.textContent = error.message || 'Unable to assign this ticket. Please try again.';
-        assignmentErrorBanner.hidden = false;
+        showTicketError(error.message || 'Unable to assign this ticket. Please try again.');
         button.disabled = false;
         button.textContent = 'Assigned to me';
+    }
+}
+
+async function updateTicketStatus(ticketId, supporter, select, statusDot) {
+    const previousStatus = select.dataset.previousStatus || select.value;
+    const selectedStatus = select.value;
+    ticketErrorBanner.hidden = true;
+    select.disabled = true;
+
+    try {
+        const response = await fetch(`/api/tickets/${encodeURIComponent(ticketId)}/status`, {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ supporterId: supporter.id, status: selectedStatus }),
+        });
+        const result = await response.json();
+        if (!response.ok) {
+            throw new Error(result.error || 'Unable to update ticket status.');
+        }
+
+        select.dataset.previousStatus = result.ticket.status;
+        select.value = result.ticket.status;
+        setStatusDot(statusDot, result.ticket.status);
+    } catch (error) {
+        select.value = previousStatus;
+        showTicketError(error.message || 'Unable to update ticket status. Please try again.');
+    } finally {
+        select.disabled = false;
     }
 }
 
@@ -120,6 +179,7 @@ async function loadTickets() {
         }
 
         ticketList.replaceChildren(...result.tickets.map((ticket) => createTicketItem(ticket, supporter)));
+        ticketErrorBanner.hidden = true;
         ticketMessage.hidden = true;
     } catch (error) {
         ticketMessage.textContent = error.message || 'Unable to load tickets. Please try again.';
