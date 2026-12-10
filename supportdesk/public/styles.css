@@ -40,6 +40,78 @@ body {
     text-align: center;
 }
 
+.ticket-card {
+    width: min(100%, 760px);
+}
+
+.ticket-card h1 {
+    margin: 24px 0;
+    text-align: center;
+}
+
+.ticket-list {
+    display: grid;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ticket-item {
+    padding: 20px;
+    border: 1px solid #e0e6f0;
+    border-radius: 12px;
+}
+
+.ticket-title {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.ticket-description {
+    margin: 0 0 12px;
+    color: #536179;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.ticket-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    flex: 0 0 12px;
+    border-radius: 50%;
+}
+
+.status-open {
+    background: #248a43;
+}
+
+.status-in-progress {
+    background: #e4a817;
+}
+
+.status-closed {
+    background: #c43d3d;
+}
+
+.status-unknown {
+    background: #68758a;
+}
+
+.ticket-message {
+    color: #536179;
+    text-align: center;
+}
+
 h1 {
     margin: 0;
     font-size: 20px;

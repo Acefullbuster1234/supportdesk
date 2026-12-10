@@ -29,6 +29,10 @@ async function listUnassignedTickets() {
     return Ticket.find({ owner: { $exists: false } });
 }
 
+async function listTickets() {
+    return Ticket.find({});
+}
+
 async function claimTicket(ticketId, supporterId) {
     if (typeof ticketId !== 'string' || !mongoose.isObjectIdOrHexString(ticketId)) {
         throw createError(400, 'A valid ticketId is required');
@@ -56,5 +60,6 @@ async function claimTicket(ticketId, supporterId) {
 module.exports = {
     claimTicket,
     createTicket,
+    listTickets,
     listUnassignedTickets,
 };
