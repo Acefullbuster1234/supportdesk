@@ -1,0 +1,10 @@
+const express = require('express');
+const ticketController = require('../controller/ticketController');
+
+const router = express.Router();
+
+router.post('/', ticketController.createTicket);
+router.get('/unassigned', ticketController.listUnassignedTickets);
+router.post('/:ticketId/claim', ticketController.claimTicket);
+
+module.exports = router;
