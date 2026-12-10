@@ -46,9 +46,20 @@ async function claimTicket(req, res) {
     }
 }
 
+async function updateTicketStatus(req, res) {
+    const { supporterId, status } = req.body || {};
+    try {
+        const ticket = await ticketService.updateTicketStatus(req.params.ticketId, supporterId, status);
+        res.status(200).json({ status: 'success', ticket });
+    } catch (error) {
+        handleError(res, error);
+    }
+}
+
 module.exports = {
     claimTicket,
     createTicket,
     listTickets,
     listUnassignedTickets,
+    updateTicketStatus,
 };

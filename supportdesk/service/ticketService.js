@@ -2,6 +2,8 @@ const mongoose = require('mongoose');
 const Supporter = require('../models/supporter');
 const Ticket = require('../models/ticket');
 
+const ticketStatuses = ['Open', 'In Progress', 'Closed'];
+
 function createError(status, message) {
     const error = new Error(message);
     error.status = status;
@@ -57,9 +59,32 @@ async function claimTicket(ticketId, supporterId) {
     return ticket;
 }
 
+async function updateTicketStatus(ticketId, supporterId, status) {
+    if (typeof ticketId !== 'string' || !mongoose.isObjectIdOrHexString(ticketId)) {
+        throw createError(400, 'A valid ticketId is required');
+    }
+    if (typeof supporterId !== 'string' || !mongoose.isObjectIdOrHexString(supporterId)) {
+        throw createError(400, 'A valid supporterId is required');
+    }
+    if (!ticketStatuses.includes(status)) {
+        throw createError(400, 'A valid ticket status is required');
+    }
+
+    const ticket = await Ticket.findOneAndUpdate(
+        { _id: ticketId, owner: supporterId },
+        { $set: { status } },
+        { new: true, runValidators: true },
+    );
+    if (!ticket) {
+        throw createError(403, 'Only the assigned supporter can change this ticket status');
+    }
+    return ticket;
+}
+
 module.exports = {
     claimTicket,
     createTicket,
     listTickets,
     listUnassignedTickets,
+    updateTicketStatus,
 };
