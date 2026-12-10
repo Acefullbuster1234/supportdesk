@@ -1,7 +1,3 @@
-<img width="2274" height="1202" alt="billede" src="https://github.com/user-attachments/assets/d93f4ea6-ea4f-43aa-a13e-e728c6d196d3" />
-
-
-
 6. Teknologiopgaver 
 
 Teknologiopgave 1 – Netværksdesign 
@@ -15,6 +11,10 @@ Hvordan kan klient-servermodellen anvendes i forhold til at forklare modellen?
 Hvad er forskellen på en MAC- og en IP-adresse? 
  
 Vis i Packet Tracer, hvordan man konfigurerer IP-indstillingerne på en computer. 
+<img width="2274" height="1202" alt="billede" src="https://github.com/user-attachments/assets/d93f4ea6-ea4f-43aa-a13e-e728c6d196d3" />
+
+
+
 
 Teknologiopgave 2 – Sikkerhedsforanstaltninger 
 
