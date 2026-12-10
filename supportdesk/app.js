@@ -1,4 +1,5 @@
 const express = require('express');
+const path = require('node:path');
 const supportRoutes = require('./routes/supportRoute');
 const ticketRoutes = require('./routes/ticketRoute');
 
@@ -8,9 +9,6 @@ app.use(express.json());
 
 app.use('/api/supporters', supportRoutes);
 app.use('/api/tickets', ticketRoutes);
-
-app.get('/', (req, res) => {
-    res.send('Hello, World!');
-});
+app.use(express.static(path.join(__dirname, 'public')));
 
 module.exports = app;

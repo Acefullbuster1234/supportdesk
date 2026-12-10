@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Log in to SupportDesk">
+    <title>Log in | SupportDesk</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/login.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <section class="card login-card" aria-labelledby="page-title">
+            <a class="back-link" href="/">SupportDesk</a>
+            <h1 id="page-title">Supporter log in</h1>
+            <form id="login-form">
+                <label for="supporter-name">Name</label>
+                <input id="supporter-name" name="name" type="text" maxlength="100" autocomplete="username" required>
+                <p id="form-message" class="form-message" role="alert" aria-live="polite"></p>
+                <button id="submit-button" class="button" type="submit">Log in</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
