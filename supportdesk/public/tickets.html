@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SupportDesk ticket overview">
+    <title>Ticket overview | SupportDesk</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/tickets.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <section class="card ticket-card" aria-labelledby="page-title">
+            <a class="back-link" href="/">SupportDesk</a>
+            <h1 id="page-title">Ticket overview</h1>
+            <p id="ticket-message" class="ticket-message" role="status" aria-live="polite">Loading tickets...</p>
+            <ul id="ticket-list" class="ticket-list" aria-label="Support tickets"></ul>
+        </section>
+    </main>
+</body>
+</html>
