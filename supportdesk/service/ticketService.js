@@ -30,7 +30,7 @@ async function listUnassignedTickets() {
 }
 
 async function listTickets() {
-    return Ticket.find({});
+    return Ticket.find({}).populate('owner', 'name');
 }
 
 async function claimTicket(ticketId, supporterId) {
