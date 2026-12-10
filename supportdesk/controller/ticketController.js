@@ -27,6 +27,15 @@ async function listUnassignedTickets(req, res) {
     }
 }
 
+async function listTickets(req, res) {
+    try {
+        const tickets = await ticketService.listTickets();
+        res.status(200).json({ status: 'success', tickets });
+    } catch (error) {
+        handleError(res, error);
+    }
+}
+
 async function claimTicket(req, res) {
     const { supporterId } = req.body || {};
     try {
@@ -40,5 +49,6 @@ async function claimTicket(req, res) {
 module.exports = {
     claimTicket,
     createTicket,
+    listTickets,
     listUnassignedTickets,
 };

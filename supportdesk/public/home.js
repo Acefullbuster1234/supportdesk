@@ -1,4 +1,5 @@
 const loginLink = document.querySelector('#login-link');
+const ticketOverviewLink = document.querySelector('#ticket-overview-link');
 const logoutButton = document.querySelector('#logout-button');
 const welcomeMessage = document.querySelector('#welcome-message');
 
@@ -17,6 +18,7 @@ function getSupporter() {
 const supporter = getSupporter();
 if (supporter) {
     loginLink.remove();
+    ticketOverviewLink.hidden = false;
     logoutButton.hidden = false;
     welcomeMessage.textContent = `Welcome, ${supporter.name}`;
     welcomeMessage.hidden = false;
