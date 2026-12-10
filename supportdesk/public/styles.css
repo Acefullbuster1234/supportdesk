@@ -84,6 +84,22 @@ body {
     font-weight: 600;
 }
 
+.ticket-owner {
+    margin: 12px 0 0;
+    color: #536179;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.assign-button {
+    margin-top: 12px;
+}
+
+.assign-button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
 .status-dot {
     width: 12px;
     height: 12px;
